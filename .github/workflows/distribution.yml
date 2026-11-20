@@ -1,0 +1,52 @@
+name: Prepare skill distribution
+
+on:
+  push:
+    branches: [main]
+    paths: ['skills/**', 'rules/**', 'scripts/package-plugins.mjs', 'scripts/sync-skill-static.mjs', 'package.json', 'LICENSE', 'site/static/logo.png', '.github/workflows/distribution.yml']
+  pull_request:
+    paths: ['skills/**', 'rules/**', 'scripts/package-plugins.mjs', 'scripts/sync-skill-static.mjs', 'package.json', 'LICENSE', 'site/static/logo.png', '.github/workflows/distribution.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      DISABLE_TELEMETRY: '1'
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-node@v7.1.0
+        with:
+          node-version: '24'
+      - name: Package from the canonical skill
+        run: node scripts/package-plugins.mjs
+      - name: Check ZIP integrity and bundled rules
+        run: |
+          python - <<'PY'
+          import json, pathlib, zipfile
+          manifest = json.loads(pathlib.Path('dist/plugins/manifest.json').read_text())
+          with zipfile.ZipFile('dist/plugins/' + manifest['archive']) as archive:
+              assert archive.testzip() is None
+              for item in manifest['files']:
+                  assert item['path'] in archive.namelist()
+              assert 'skills/smellcheck/LICENSE' in archive.namelist()
+              assert 'skills/smellcheck/rules/core.md' in archive.namelist()
+              assert '.claude-plugin/plugin.json' in archive.namelist()
+          PY
+      - name: Check local installation without ranking telemetry
+        run: |
+          mkdir -p "$RUNNER_TEMP/smellcheck-install"
+          cd "$RUNNER_TEMP/smellcheck-install"
+          npx --yes skills@1.9.0 add "$GITHUB_WORKSPACE" --skill smellcheck --agent codex claude-code --copy --yes
+          diff -r "$GITHUB_WORKSPACE/skills/smellcheck" .agents/skills/smellcheck
+          diff -r "$GITHUB_WORKSPACE/skills/smellcheck" .claude/skills/smellcheck
+      - uses: actions/upload-artifact@v7.0.2
+        with:
+          name: smellcheck-directory-package-${{ github.sha }}
+          path: dist/plugins/
+          if-no-files-found: error
+          retention-days: 14

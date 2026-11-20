@@ -16,8 +16,25 @@ them and edits. Nothing scans the tree. v1 has no CLI.
 
 Written **Smell Check**. Prose, not code smells.
 
-**Get started:** pick the agent, install the skill, then run the
-first try-it on that page:
+## Install and try it
+
+With Node.js 22.20 or newer, run this in the project where you write:
+
+```bash
+npx skills add Catalyst-Forge-LLC/smellcheck --skill smellcheck
+```
+
+Choose your agent, then ask it:
+
+> Use Smell Check on this draft. Keep my facts and voice. Ask me about
+> missing facts instead of inventing them.
+
+Paste a paragraph after that request. The skill includes its rule files.
+The Skills CLI installs the skill; it does not evaluate or rewrite text itself.
+For updates, run `npx skills update smellcheck` in that project.
+
+**Without Node:** pick the agent, download the skill, then run the first
+try-it on that page:
 [smellcheck.dev/docs/install](https://smellcheck.dev/docs/install).
 
 - [Cursor](https://smellcheck.dev/docs/install#cursor)
@@ -118,6 +135,12 @@ pnpm install
 pnpm test
 pnpm site:dev
 ```
+
+Native plugin package: `pnpm plugins:pack` generates
+`dist/plugins/smellcheck-<version>.zip` and a file/hash manifest from the
+same skill source. It contains a portable manifest and Claude-compatible
+metadata. See [distribution maintenance](docs/DISTRIBUTION.md) for checks
+and directory submission status.
 
 Site (FilePress + docs mount): `pnpm ship`. The maintainer publishes to npm.
 Agents must not run `npm publish`.

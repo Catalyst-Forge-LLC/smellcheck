@@ -49,6 +49,7 @@ function copySkillTree(destDir) {
 	rmSync(destDir, { recursive: true, force: true });
 	mkdirSync(join(destDir, "rules"), { recursive: true });
 	copyFileSync(join(skillSrcDir, "SKILL.md"), join(destDir, "SKILL.md"));
+	copyFileSync(join(root, "LICENSE"), join(destDir, "LICENSE"));
 	copyFileSync(join(skillSrcDir, "SKILL_FACTS.md"), join(destDir, "SKILL_FACTS.md"));
 	for (const name of ruleMarkdownNames()) {
 		copyFileSync(join(skillRulesDir, name), join(destDir, "rules", name));
@@ -127,6 +128,7 @@ function writeStoreZip(entries, destPath) {
 	writeFileSync(destPath, Buffer.concat([...locals, ...centrals, eocd]));
 }
 
+copyFileSync(join(root, "LICENSE"), join(skillSrcDir, "LICENSE"));
 const ruleNames = ruleMarkdownNames();
 const exampleNames = readdirSync(examplesDir)
 	.filter((name) => name.endsWith(".md"))
@@ -138,6 +140,7 @@ copySkillTree(siteSkillDir);
 copySkillTree(cursorSkillDir);
 
 const zipEntries = [
+	{ name: `${skillName}/LICENSE`, data: readFileSync(join(root, "LICENSE")) },
 	{
 		name: `${skillName}/SKILL.md`,
 		data: readFileSync(join(skillSrcDir, "SKILL.md")),

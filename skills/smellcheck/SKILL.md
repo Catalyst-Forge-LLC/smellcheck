@@ -1,9 +1,9 @@
 ---
 name: smellcheck
 description: >-
-  Editorial rules for publishable prose. Use when drafting pages,
-  essays, emails, posts, filings, or papers; or spray, smell-check,
-  audit, or publish. Named file or pasted prose. Not for code or diffs.
+  Revise padded or AI-sounding prose while preserving facts and voice.
+  Use when drafting or editing prose, or asking for a smell check, spray,
+  or prose audit. Not for code or diffs.
 ---
 
 # Smell Check

@@ -2,12 +2,41 @@
 title: Get started
 ---
 
-Install the skill in your agent, then use it. You do not need Node or npm for this path. Nothing scans the tree. v1 has no CLI. The bundled defaults are enough for the first run. An overlay is optional later.
+Install the skill in your agent, then use it. The manual download needs no Node or npm; the optional Skills CLI route below does. Nothing scans the tree. v1 has no CLI. The bundled defaults are enough for the first run. An overlay is optional later.
+
+## Install with the Skills CLI
+
+If you have Node.js 22.20 or newer, run this in your writing project:
+
+```bash
+npx skills add Catalyst-Forge-LLC/smellcheck --skill smellcheck
+```
+
+Choose your agent. For a non-interactive Codex or Claude Code install:
+
+```bash
+npx skills add Catalyst-Forge-LLC/smellcheck --skill smellcheck -a codex -y
+npx skills add Catalyst-Forge-LLC/smellcheck --skill smellcheck -a claude-code -y
+```
+
+These are project installs. Add `--global` for all your projects.
+The CLI supplies the files; your agent uses them to revise the draft.
+Public-source installation for Codex and Claude Code was checked with
+Skills CLI 1.9.0 on November 20, 2026. That check confirms the files and
+rules installed, not that every host/model produces the same rewrite.
+
+Ask your agent to use Smell Check on a paragraph, preserve its facts and
+voice, and ask about missing facts. Check that it loaded `SKILL.md` and
+`rules/core.md`. You should receive revised prose using the supplied facts.
+
+Update from that project with `npx skills update smellcheck`; remove with
+`npx skills remove smellcheck`. The manual download paths below need no Node.
 
 ## Supported hosts
 
 | Host | Scope | Required | Notes |
 | --- | --- | --- | --- |
+| Codex | Skills CLI project or global install | Node.js 22.20+ for CLI | Files installed in an isolated check; model behavior is separate |
 | Cursor | Project or user skills folder | Readable skill folder | Host listing / discovery not independently verified in this docs pass |
 | Claude Code | Project or `~/.claude/skills/` | Readable skill folder | Same |
 | Claude.ai | Uploaded skill zip | Chat (or files if the host provides them) | Same |
