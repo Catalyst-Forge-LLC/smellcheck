@@ -309,6 +309,14 @@ finding. The rest are density.
   preserve deliberate emphasis, dialogue, and useful parallel definitions.
   Vary the rhythm without making every sentence longer or adding a
   connective to every opening.
+
+  Check connections across paragraph breaks, too. An opening may
+  introduce a principle, instruction, or change of tone before the
+  reader understands how it follows from the preceding passage. Make
+  that relationship clear through wording or order. Preserve direct
+  openings and deliberate short statements when their place in the
+  discussion is already clear; do not add a softening phrase to every
+  paragraph.
 - **Bold-lead lists.** Every bullet "**Label.** Explanation" is a
   template when the whole piece does it.
 - **Riddle labels.** A bold lead-in or heading that is an aphorism the
