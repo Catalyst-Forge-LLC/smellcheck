@@ -245,8 +245,8 @@ Hidden verb and unparseable (including an orphaned referent, or
 insider code only the map-holder would get) fail in a single sentence.
 Flattened visual does too. A translation sentence does too. So do a
 distant pointer and a phantom
-definite. A register seam fails once per passage. A mismatched list
-stem fails once per list. A
+definite. A register seam or broken sentence-to-sentence connection can
+fail once per passage. A mismatched list stem fails once per list. A
 permission-slip closer on a public post or page does too. One is a
 finding. The rest are density.
 
@@ -297,6 +297,18 @@ finding. The rest are density.
   passage is echoed later (steps an example walks through), change
   both so they still match. A marked shift stays: a quoted message,
   a code block, a definition set off as one.
+- **Sentence-to-sentence cohesion.** Each sentence makes sense alone,
+  but the next starts over with a new topic, definition, or instruction
+  before developing the thought already in the reader's mind. Test:
+  read adjacent sentences together. Can the reader follow the connection,
+  or must they supply a missing step? Carry an existing subject into the
+  next thought, reorder the ideas, or combine sentences when their
+  relationship is clear. Add a transition only when it expresses a real
+  connection; do not invent a cause or motive to smooth the prose. One
+  broken connection can be a finding. Short sentences alone are not:
+  preserve deliberate emphasis, dialogue, and useful parallel definitions.
+  Vary the rhythm without making every sentence longer or adding a
+  connective to every opening.
 - **Bold-lead lists.** Every bullet "**Label.** Explanation" is a
   template when the whole piece does it.
 - **Riddle labels.** A bold lead-in or heading that is an aphorism the
@@ -400,7 +412,7 @@ finding. The rest are density.
 | Mode | Extra watch |
 | --- | --- |
 | **Agent chat** | Honest framing, validation theater, suspense, dramatic apology, genuinely-stack, helper theater |
-| **Drafts / posts / pages** | Escalation formula, insight-labeling without evidence, setup sentences, cataphoric teasers, riddle labels, cozy machinery, operator notes in the brochure, hand-holding, unparseable sentences, translation sentence, register seam, distant pointer, phantom definite, list stem mismatch, hidden verb, sense collision, haughty hero-noun, em-dash furniture, triad packing, participial afterthoughts, permission-slip offer, over-spray in your own rewrite |
+| **Drafts / posts / pages** | Escalation formula, insight-labeling without evidence, setup sentences, cataphoric teasers, riddle labels, cozy machinery, operator notes in the brochure, hand-holding, unparseable sentences, translation sentence, register seam, sentence-to-sentence cohesion, distant pointer, phantom definite, list stem mismatch, hidden verb, sense collision, haughty hero-noun, em-dash furniture, triad packing, participial afterthoughts, permission-slip offer, over-spray in your own rewrite |
 
 The table is extra watch, not a partition. Chat theater infects drafts.
 Publish tells show up in chat.
@@ -556,6 +568,17 @@ Bad: "It can also make us more certain than the moment warrants."
 Good: "It can also make us more sure than this one moment supports."  
 (Still fine: "A small silence becomes a climate." "A named question
 gives an explanation a target, not a warrant.")
+
+**Sentence-to-sentence cohesion**
+
+Bad: "The class starts Monday. Preparation takes time. Students need
+two hours to read the first chapter."
+
+Good: "The class starts Monday, and students need two hours beforehand
+to read the first chapter."
+
+(Keep a deliberate short beat. Repair the missing connection, not the
+sentence length.)
 
 **Register seam**  
 Bad (in a warm post): "These are four steps to run before you

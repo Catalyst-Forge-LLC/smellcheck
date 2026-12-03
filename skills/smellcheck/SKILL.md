@@ -34,7 +34,9 @@ it only when they have to decode. A translation sentence makes the
 reader unpack reach, establish, or permit. Spell the fact. A
 target, not a warrant, stays. One passage in another voice
 (spec-voice steps in a warm post) is a register seam. Match the
-piece. Em dashes earn their place; most don't. Judge the
+piece. Check how adjacent sentences connect, not only how each reads
+alone. Preserve deliberate short beats while repairing missing links.
+Em dashes earn their place; most don't. Judge the
 sentence, not the byline. Spray the prose, not the author. Earn the
 word. Filings use `rules/civic.md`. Papers use `rules/academic.md`.
 
