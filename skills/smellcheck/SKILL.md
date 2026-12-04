@@ -1,9 +1,9 @@
 ---
 name: smellcheck
 description: >-
-  Revise padded or AI-sounding prose while preserving facts and voice.
-  Use when drafting or editing prose, or asking for a smell check, spray,
-  or prose audit. Not for code or diffs.
+  Revise and polish prose while preserving facts, meaning, and voice.
+  Use when drafting, editing, or requesting a smell check, spray, prose
+  audit, or finishing pass. Not for code or diffs.
 ---
 
 # Smell Check
@@ -85,6 +85,14 @@ from this folder.
 Reference docs, changelogs, API pages, UI chrome: core only. Do not
 inject a scene to satisfy essay law.
 
+## Finishing pass
+
+When asked for a careful final polish, read `rules/finishing.md` with
+core in context. Improve flow, rhythm, precision, and emotional
+continuity while preserving the author's meaning and voice. Keep
+changes that make a concrete gain; leave strong passages alone.
+This optional pass does not change the ordinary spray workflow.
+
 ## Publish pass
 
 Read `rules/core.md` plus the overlay if present, then `rules/audit.md`
@@ -95,6 +103,7 @@ or `rules/claims.md`. Both are additive. Do not use the prompt alone.
 - Smell-check this page.
 - Spray this page.
 - Run Smell Check on the README.
+- Give this draft a careful finishing pass. Preserve what already works.
 - Publish pass on the About copy.
 - Spray this comment letter.
 - Spray this working paper.

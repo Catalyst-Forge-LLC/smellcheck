@@ -9,6 +9,7 @@ Markdown you install and point an agent at. Canon lives in `rules/` in this repo
 | `rules/core.md` | Shared law. Always. Register, applicability heuristic, teaching antithesis, hard bans, cadence budgets, chat vs publish. |
 | `rules/audit.md` | Paste-in smell audit (score, flags, protect list, top 5). Additive to core. |
 | `rules/claims.md` | Skeptical peer review. Substance first, voice after. |
+| `rules/finishing.md` | Optional careful polish: flow, rhythm, precision, and emotional continuity. Preserves meaning and voice. |
 | `rules/essays.md` | Longform: one register, author in the essay, concrete instance, talk extras. Not for reference docs. |
 | `rules/landing.md` | Page copy: pronouns, rhetorical budgets, substance, read-aloud. |
 | `rules/outreach.md` | Email / DM / text. Relationship first, one ask. |
@@ -23,4 +24,4 @@ Genre files assume `core.md` and are additive: surface law only. Do not copy the
 
 When drafting a specific surface, open that genre file. Filings and testimony: `civic.md`. Papers: `academic.md`. Reference docs, changelogs, API pages, UI chrome: core only.
 
-Raw on this host: [core.md](/rules/core.md), [audit.md](/rules/audit.md), [claims.md](/rules/claims.md), [essays.md](/rules/essays.md), [landing.md](/rules/landing.md), [outreach.md](/rules/outreach.md), [launch.md](/rules/launch.md), [civic.md](/rules/civic.md), [academic.md](/rules/academic.md), [cursor.mdc](/rules/cursor.mdc), [agents.md](/rules/agents.md). Overlay examples: [skeleton](/examples/overlay.md), [this package](/examples/overlay.smellcheck.md).
+Raw on this host: [core.md](/rules/core.md), [audit.md](/rules/audit.md), [claims.md](/rules/claims.md), [finishing.md](/rules/finishing.md), [essays.md](/rules/essays.md), [landing.md](/rules/landing.md), [outreach.md](/rules/outreach.md), [launch.md](/rules/launch.md), [civic.md](/rules/civic.md), [academic.md](/rules/academic.md), [cursor.mdc](/rules/cursor.mdc), [agents.md](/rules/agents.md). Overlay examples: [skeleton](/examples/overlay.md), [this package](/examples/overlay.smellcheck.md).

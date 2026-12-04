@@ -24,7 +24,8 @@ Protected maxims (do not rewrite into a cleverer synonym):
 - Have you smell-checked that?
 
 **Also in this package:** `audit.md` (smell), `claims.md` (substance then
-voice), `essays.md`, `landing.md`, `outreach.md`, `launch.md`,
+voice), `finishing.md` (optional careful polish), `essays.md`,
+`landing.md`, `outreach.md`, `launch.md`,
 `civic.md`, `academic.md`. The pocket card `cursor.mdc` ships in `rules/`
 on npm and on this host. It is not in the skill ZIP. The host pointer
 `agents.md` ships in `rules/` and in the skill ZIP.

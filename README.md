@@ -4,6 +4,8 @@
 
 # Smell Check
 
+Remove what distracts. Bring out what delights.
+
 An installable writing skill for AI agents.
 
 Smell Check finds the habits that make writing sound generated or
@@ -85,6 +87,19 @@ it points at something you can see.
 The [install guide](https://smellcheck.dev/docs/install) has a file to
 try it on.
 
+## A careful finishing pass
+
+For a draft you already like, ask:
+
+> Give this draft a careful finishing pass with Smell Check. Improve
+> flow, rhythm, and clarity while preserving my meaning and voice.
+
+The optional [finishing pass](rules/finishing.md) looks for concrete
+gains and checks each revision in context. It preserves purposeful
+short lines, adverbs, repetition, and dialogue. A strong passage can
+stay as it is. The result is revised prose, with a brief account of
+material changes and any choices that still need the author.
+
 ## Other installation methods
 
 npm supplies the rule files and the skill folder. It does not
@@ -125,7 +140,7 @@ AI writing, whoever typed it. If the prose smells, spray it.
 ## xFacts label
 
 - **AppFacts:** [viewer](https://appfacts.dev/v#af1.eNp1UUtrAjEQ_ivLd45Kr7kKhRbby3orpYzJmE3NiyS7ZRH_e4krRQ-9TSbfa2bOmCCfBAJ5hkTv2bluO7A6QaDOqTWdPWTKMwRKpToWSJCqdmIIOKs4lIZ6e9kvCHWCPMNRMCOZ9rOfE_cq21RF90oTLTUE8hiqvfq-R83r73IVmJ0NBhLbvofAEEu9vV0c9dFRbr6J1IkMf3kKZDhDIoXkcRHQnArkxxkBEj-ZgnGcG-NBotOcXJw9h4qLWMCG69E6TplLuRF0VGPDULUxdIvZwvkUKJP6M3oI1-LccncUdMfacKeiT-N1lMY9jNbptqf_Bxmi57RscKg1FbnZlHYe1a6z1jw1J06x2BrzfIcytg7jYa2i32ypkptLXT3HbHi1223vNHD5BdsPrdY) · [raw](https://github.com/Catalyst-Forge-LLC/smellcheck/blob/main/APP_FACTS.md)
-- **SkillFacts:** [viewer](https://skillfacts.dev/v#sf1.eJydlEFrGzEQhf-KmLN27bhQyvZUQguh7qm9hWDG0nhXWCstmpEXY_zfixQnDTSHJWd9epp580YX4KPzfndAI7w7UWIXA3Swbu_aNWgIOBJ08Hsk79X9QOYIGiydyMeJEnRwj4L-zKJ-xNQTaHir8and3IEGFpTM0AEacacCeWcocFH-9fAHNBxdsNCByYljampJoGHKaYqV-m6dxOTQq5Q9sTrEpKa8944H3HtSU4pMXxVPCc9aYbZOtMJgX6BmQmY1x3Q8-Dg_3__20CCzYyGr5uTEhR40DHGkCfvy6CAycbdacWnelN5bSyfQkGiKXAo6v6F6J0PetyaOqxdPmupJs93ev9EofaV4ooDBEHQX4JiToQ8qPbf33iSuGlxgSdmIi4F3idAM9b2BvIcOQgxlFIGk-AIduHHyjixoODhPfGahETpIhLYpBlVNidEXsQMlCoYsdI9PGvY5WE92h0lcjRJ0jxeYUIYSnp8P22072n9zjlJKvupXpE51ZWKiJVyd7yJBj27kJSQx43kR6TFYF_olaMxSXV8mm8My0riTM4tsMmhpXMj2FOTd_p80UJ-IuWRHyNNIUoN_y48lFhewhqyE4aqhp0AJpYTjAhalhHuz3nxu1l-aTflVbkAssR0w2AazDDGRLQkziayT-tyr0G52tdjXlSw_RA3abSX32XnZ7c__7YFq1MuleZ5bczs8lLO6YnC9_gWKW7kk) · [raw](https://github.com/Catalyst-Forge-LLC/smellcheck/blob/main/skills/smellcheck/SKILL_FACTS.md)
+- **SkillFacts:** [viewer](https://skillfacts.dev/v#sf1.eJydVMGK2zAQ_RXhs-2kYSnL9lRCC6HZU3srxcjS2B4iS0YaxYSQf-9Im6SB7sHsydbo6c3ozRudi3BAY5pOKgrNEXxAZ4uXYl1_qtdFWVg5Ai9_jmCM2A6gDhzUcATjJvC8s5UkzSmQ-O58D7z5yPFUP3MkkKQYOMA58JgwBhXYkIhfd794fUCreaGiD85XuSKOTtFPLqO-aSTnURrho4EgOufFFFuDYZCtATF5xn0RYfLyVIoOLW-g7UshI5_kj9U3fDXJEMTs_KEzbn6j-rqrOIiBQIvZI_FRTj-4ESbZp_wD0RReVquQZFBJhZo1YIwHrjDVdnpA9UhDbGvlxtVNnSqrU-332weOdEXvjmClVZzlXAQXvYIPMr1d772eXMoCbSAfWX5nQ-NBqiHnG5iA8dbZ1BULlHThAI6TQdAc65D1ZioYOcwHdZUEypzknElkHXjgC3ADf_8pizZabUA30hNmU3H4XEyShmSjH7v9vh71v5Y7SiVfyjskN3ilnIcluNzfRYRG4hiWIO_uWQKGEORpEa1hDy4kdZFyi5bRRrsMqfCIapGmSmoYF2J7sPTu_dkK0HvWJxmNwMAIlKfkajYNgedMZkcm57ChmAu8pOSkc6H5h9Gb9eZztX6uNukxugJc8vjAelYy0sBO0cmOir9IOd2dqJkxF3uf3_SyZFde57eNaKhpT_8NjajE7dA8z7W6bnZpL89jcbn8BXsWzGY) · [raw](https://github.com/Catalyst-Forge-LLC/smellcheck/blob/main/skills/smellcheck/SKILL_FACTS.md)
 
 
 ## Development

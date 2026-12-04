@@ -9,6 +9,7 @@ export const ruleIds = [
 	"core",
 	"audit",
 	"claims",
+	"finishing",
 	"essays",
 	"landing",
 	"outreach",
@@ -23,6 +24,7 @@ export const files = {
 	core: join(rulesDir, "core.md"),
 	audit: join(rulesDir, "audit.md"),
 	claims: join(rulesDir, "claims.md"),
+	finishing: join(rulesDir, "finishing.md"),
 	essays: join(rulesDir, "essays.md"),
 	landing: join(rulesDir, "landing.md"),
 	outreach: join(rulesDir, "outreach.md"),
@@ -54,6 +56,11 @@ export const catalog: ReadonlyArray<{
 		id: "claims",
 		title: "Claims + voice",
 		use: "Skeptical peer review. Substance first so you do not cologne a lie, then smell-check.",
+	},
+	{
+		id: "finishing",
+		title: "Finishing pass",
+		use: "Optional careful polish: flow, rhythm, precision, and emotional continuity, with meaning and voice preserved.",
 	},
 	{
 		id: "essays",

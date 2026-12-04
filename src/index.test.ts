@@ -427,6 +427,15 @@ test("static sync copies skill and core onto the site", () => {
 	assert.equal(readFileSync(join(packageRoot, "site", "static", "skills", "smellcheck", "SKILL_FACTS.md"), "utf8"), factsSource);
 	assert.equal(readFileSync(join(packageRoot, ".cursor", "skills", "smellcheck", "SKILL_FACTS.md"), "utf8"), factsSource);
 	assert.ok(zipNames.includes("smellcheck/rules/core.md"));
+	const finishing = readRule("finishing");
+	for (const base of [
+		join(packageRoot, "site", "static", "rules"),
+		join(packageRoot, "site", "static", "skills", "smellcheck", "rules"),
+		join(packageRoot, ".cursor", "skills", "smellcheck", "rules"),
+	]) {
+		assert.equal(readFileSync(join(base, "finishing.md"), "utf8"), finishing);
+	}
+	assert.ok(zipNames.includes("smellcheck/rules/finishing.md"));
 	assert.ok(!zipNames.some((name) => name.includes("cursor.mdc")));
 });
 
