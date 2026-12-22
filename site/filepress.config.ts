@@ -10,11 +10,10 @@ export default defineFilepressConfig({
 	lede: "Writing skill for your AI agent",
 	url: 'https://smellcheck.dev',
 	author: 'Catalyst Forge LLC',
-	logo: '/logo.png',
-	ogImage: '/logo.png',
+	logo: null,
+	ogImage: '/og.png',
 	homePage: 'home',
 	nav: [
-		{ label: 'Home', href: '/' },
 		{ label: 'Get started', href: '/docs/install' },
 		{ label: 'Docs', href: '/docs/' },
 		{ label: 'Posts', href: '/posts' },

@@ -4,21 +4,23 @@ description: "Give your agent an email, page, or draft. Smell Check rewrites inf
 order: 0
 ---
 
-<section class="value-hero" aria-label="Smell Check overview"><div class="value-intro"><div class="value-headline"><p class="value-kind">Writing skill for your AI agent</p><h1 class="hero-phrased"><span class="hero-phrase">Keep your voice.</span> <span class="hero-phrase">Lose the padded prose.</span></h1></div><div class="value-pitch"><p class="value-lede">Give your agent an email, page, or draft. Smell Check rewrites inflated phrasing and unsupported claims while preserving the facts, feeling, and ask. You get revised text you can use.</p><div class="cta-row"><a class="cta cta-primary" href="/docs/install">Install Smell Check</a><a class="cta cta-secondary" href="#an-email-that-buries-the-ask">See the complete email edit</a></div><p class="value-limit">An editorial method. It does not detect who wrote a text or invent evidence for a claim.</p></div></div>
-<figure class="value-proof worked-example example-pair" id="an-email-that-buries-the-ask" tabindex="-1">
-<figcaption>Put the meeting change where the reader can find it</figcaption>
-<p class="example-context">Illustrative email edit. The request and apology stay; the padding goes.</p>
-<section class="example-step" aria-labelledby="example-step-1">
-<h2 id="example-step-1"><span>Before · your draft</span> The ask is buried in the middle</h2>
-<blockquote><p>I hope this message finds you well. I wanted to reach out to let you know that, unfortunately, we will need to reschedule Thursday’s meeting. I truly apologize for any inconvenience this may cause, and I appreciate your understanding and flexibility.</p></blockquote>
+<section class="stage" data-scene="clean" id="an-email-that-buries-the-ask" aria-label="Smell Check overview">
+<img class="mist" src="/art/mist.webp" alt="" width="1100" height="620">
+<img class="bottle" src="/art/bottle.webp" alt="" width="226" height="671">
+<div class="copy">
+<h1>Keep your voice. Lose the padded prose.</h1>
+<p class="draft">I hope this message finds you well. I wanted to reach out to let you know that, unfortunately, we will need to reschedule Thursday’s meeting. I truly apologize for any inconvenience this may cause, and I appreciate your understanding and flexibility.</p>
+<p class="clean">I need to move Thursday’s meeting. Sorry for the shuffle. What time works for you instead?</p>
+<div class="actions">
+<a class="cta" href="/docs/install">Install Smell Check</a>
+<button type="button" data-set="padded" data-when="clean">Put the padding back</button>
+<button type="button" data-set="clean" data-when="padded" hidden>Spray it</button>
+</div>
+<p class="note">A writing skill for your AI agent. Smell Check rewrites inflated phrasing and unsupported claims while preserving the facts, feeling, and ask. It does not detect who wrote a text or invent evidence for a claim.</p>
+</div>
 </section>
-<section class="example-step example-report" aria-labelledby="example-step-2">
-<h2 id="example-step-2"><span>After · Smell Check’s rewrite</span> The change comes first, with a clear reply</h2>
-<blockquote><p>I need to move Thursday’s meeting. Sorry for the shuffle. What time works for you instead?</p></blockquote><p class="example-payoff">The recipient can see what changed and how to answer. The apology is still there.</p>
-</section>
-<p class="value-note">Smell Check returns revised prose or edits the file you named. You review the wording before sending it. It does not send the email.</p>
-<p class="example-links"><a href="#before--after">See different examples: an announcement and a supported claim</a></p>
-</figure></section>
+
+Smell Check returns revised prose or edits the file you named. You review the wording before sending it. In the email above, the recipient can see what changed and how to answer, and the apology is still there. It does not send the email.
 
 ## Before / after
 
@@ -71,3 +73,5 @@ The skill reads shared law, then a genre file if the surface needs one, then you
 The npm package also exports `readRule` so a script can load the same files. That helper does not score prose.
 
 Built by [Catalyst Forge LLC](https://www.catalystforge.com). MIT.
+
+<script src="/scene.js" defer></script>
