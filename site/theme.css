@@ -181,21 +181,72 @@ main.wrap > .home-with-rail:has(.stage) { display: block !important; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; animation: none !important; } }
 
+/* Demo controls. A picker chooses the example and a switch changes its state. Both sit on the
+ * demo they control, and neither is shaped like the main button. */
+.stage .demo-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.5rem; }
+.stage .picker { display: inline-flex; align-items: center; gap: 0.6rem; font-size: 1.0625rem; font-weight: 600; }
+.stage .picker select {
+	min-height: 48px; max-width: 100%; padding: 0 2.5rem 0 0.9rem; border: 2px solid currentColor; border-radius: var(--cta-radius, 6px);
+	background: transparent linear-gradient(45deg, transparent 50%, currentColor 50% 60%, transparent 60%) no-repeat right 1.25rem center / 0.5rem 0.4rem;
+	background-image: linear-gradient(45deg, transparent 50%, currentColor 0), linear-gradient(-45deg, transparent 50%, currentColor 0);
+	background-position: right 1.4rem top 53%, right 1rem top 53%; background-size: 0.42rem 0.42rem; background-repeat: no-repeat;
+	color: inherit; font: inherit; cursor: pointer; -webkit-appearance: none; appearance: none;
+}
+.stage .picker option { background: #fff; color: #111; }
+.stage .switch { display: inline-grid; grid-auto-flow: column; grid-auto-columns: 1fr; padding: 4px; border-radius: calc(var(--cta-radius, 6px) + 4px); background: var(--switch, rgba(0, 0, 0, 0.24)); }
+.stage .switch button { min-height: 44px; padding: 0.3rem 1.1rem; border: 0; border-radius: var(--cta-radius, 6px); background: transparent; color: var(--switch-ink, inherit); font-size: 1.0625rem; font-weight: 600; line-height: 1.15; }
+.stage .switch button[aria-pressed='true'] { background: var(--switch-on, #fff); color: var(--switch-on-ink, #111); box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35); }
+
+/* xFacts labels keep the width of a label. */
+.home-with-rail:has(.stage) > .xfacts-rail { grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 24rem)) !important; }
+
+/* Phones: one row of navigation, tables that keep readable columns, labels you swipe through. */
+@media (max-width: 40rem) {
+	.site-header .wrap { padding-block: 0.8rem 0.5rem; }
+	.site-nav { gap: 0 1.1rem; font-size: 1rem; }
+	.site-nav .nav-github .nav-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+	.site-nav .nav-github { min-width: 32px; justify-content: flex-start; }
+	.site-footer .wrap, .site-footer .footer-end { display: flex; flex-direction: column; align-items: flex-start; gap: 0.25rem; }
+	.site-footer :is(.footer-links, .footer-collections) { flex-wrap: wrap; gap: 0 1.25rem; justify-content: flex-start; }
+	.stage .demo-bar { align-items: stretch; }
+	.stage .demo-bar > * { flex: 1 1 100%; }
+	.stage .picker select { flex: 1; min-width: 0; }
+	.stage .switch { width: 100%; }
+	.prose pre, .prose pre code { font-size: 0.9375rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+	.prose pre { padding: 1rem; tab-size: 2; }
+	.prose :is(th, td) { padding-right: 1rem; }
+	.prose table:has(tr > :nth-child(4)) { display: block; overflow-x: auto; }
+	.prose table:has(tr > :nth-child(4)) :is(th, td) { min-width: 8.5rem; }
+	.prose table:has(tr > :nth-child(4)) :is(th, td):first-child { min-width: 7rem; }
+	.home-with-rail:has(.stage) > .xfacts-rail:has(> :nth-child(2)) { display: flex !important; flex-flow: row nowrap !important; gap: 0.9rem; width: 100% !important; padding: 0 var(--gutter) 1rem; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: var(--gutter); }
+	.home-with-rail:has(.stage) > .xfacts-rail:has(> :nth-child(2)) > * { flex: 0 0 min(19rem, 84vw); scroll-snap-align: start; }
+}
+
 /* ---- This site only ---- */
-.stage { position: relative; overflow: hidden; min-height: 58.5rem; }
+.stage { position: relative; overflow: hidden; min-height: 58.5rem; --switch: rgba(15, 28, 19, 0.2); --switch-on: #0f1c13; --switch-on-ink: #fff; }
 .stage .bottle { position: absolute; left: 5.9vw; top: 17.5rem; width: 262px; filter: drop-shadow(0 18px 22px rgba(10, 28, 14, 0.45)); }
 .stage .mist { position: absolute; left: calc(5.9vw + 184px); top: -8px; width: 1230px; max-width: none; transition: opacity 0.7s; pointer-events: none; -webkit-mask-image: linear-gradient(transparent, #000 90px); mask-image: linear-gradient(transparent, #000 90px); }
-.stage .copy { position: relative; margin-left: 31.4vw; max-width: 58rem; padding: 1.1rem var(--gutter) 3.5rem 0; display: flex; flex-direction: column; align-items: flex-start; gap: 2.1rem; }
-.stage h1 { font-size: clamp(3.4rem, 7.6vw, 7.2rem); font-weight: 600; line-height: 0.93; letter-spacing: -0.02em; }
-.stage .draft { max-width: 49rem; font-size: 1.4375rem; line-height: 1.55; transition: filter 0.7s, opacity 0.7s; }
-.stage .clean { max-width: 54rem; font-family: var(--font-display); font-size: clamp(2rem, 3.6vw, 3.25rem); font-weight: 500; line-height: 1.12; transition: opacity 0.7s; }
-.stage[data-scene='clean'] .draft { filter: blur(2.6px); opacity: 0.42; }
-.stage[data-scene='padded'] :is(.mist, .clean) { opacity: 0; }
-.stage .actions { display: flex; flex-wrap: wrap; gap: 0.875rem; }
-.stage .actions button { min-height: 58px; padding: 0 1.75rem; border: 2px solid #0f1c13; border-radius: 3px; background: transparent; color: inherit; font-size: 1.1875rem; font-weight: 700; }
-.stage .actions button:hover { background: #0f1c13; color: #fff; }
+.stage .copy { position: relative; margin-left: 31.4vw; max-width: 58rem; padding: 1.1rem var(--gutter) 3.5rem 0; display: flex; flex-direction: column; align-items: flex-start; gap: 1.6rem; }
+.stage h1 { font-size: clamp(3.4rem, 7.2vw, 6.8rem); font-weight: 600; line-height: 0.93; letter-spacing: -0.02em; }
 .stage .note { max-width: 44rem; }
-@media (max-width: 62rem) { .stage { min-height: 0; } .stage .mist { display: none; } .stage .bottle { position: static; width: 104px; height: auto; margin: 0.5rem 0 0 var(--gutter); } .stage .copy { margin: 0; padding: 1.5rem var(--gutter) 3rem; } }
-
-/* Smaller laptops and tablets: the bottle keeps clear of the buttons. */
+.stage .spray { align-self: stretch; margin-top: 0.75rem; padding-top: 1.5rem; border-top: 2px solid rgba(15, 28, 19, 0.45); }
+.stage .text { margin-top: 1.5rem; }
+.stage .text > div { display: grid; }
+.stage .text > div > p { grid-area: 1 / 1; transition: opacity 0.6s, filter 0.6s, visibility 0.6s; }
+.stage .draft { max-width: 49rem; font-size: 1.5rem; line-height: 1.5; }
+.stage .clean { max-width: 54rem; font-family: var(--font-display); font-size: clamp(2.1rem, 3.6vw, 3.25rem); font-weight: 500; line-height: 1.12; }
+.stage .text small { display: block; margin-top: 0.8rem; font: 600 1.0625rem/1.4 var(--font-body); }
+.stage[data-view='clean'] .draft { visibility: hidden; opacity: 0; filter: blur(8px); }
+.stage[data-view='padded'] .clean { visibility: hidden; opacity: 0; filter: blur(8px); }
+.stage[data-view='padded'] .mist { opacity: 0; }
+/* The bottle stands beside the headline on a phone. */
+@media (max-width: 62rem) {
+	.stage { min-height: 0; }
+	.stage .mist { left: auto; right: -40px; top: 0; width: 640px; opacity: 0.55; transform: scaleX(-1); }
+	.stage .bottle { left: auto; right: calc(var(--gutter) - 4px); top: 1rem; width: 70px; height: auto; }
+	.stage .copy { margin: 0; padding: 1.25rem var(--gutter) 2.75rem; }
+	.stage .text > div { display: block; }
+	.stage[data-view='clean'] .draft, .stage[data-view='padded'] .clean { display: none; }
+	.stage h1 { max-width: calc(100% - 88px); min-height: 13rem; font-size: clamp(2.9rem, 12.6vw, 5rem); }
+}
 @media (min-width: 62.01rem) and (max-width: 80rem) { .stage .bottle { width: 19vw; height: auto; } .stage .mist { left: 19.2vw; } }

@@ -23,4 +23,4 @@ Earn the word. The hunt is unearned language, not a list of "words ChatGPT uses.
 | Site | smellcheck.dev |
 | GitHub | [Catalyst-Forge-LLC/smellcheck](https://github.com/Catalyst-Forge-LLC/smellcheck) |
 
-Maintained by [Catalyst Forge LLC](https://www.catalystforge.com). MIT licensed.
+Maintained by [Catalyst Forge LLC](https://catalystforge.com/tools/). MIT licensed.
