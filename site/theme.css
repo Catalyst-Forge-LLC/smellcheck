@@ -196,3 +196,6 @@ main.wrap > .home-with-rail:has(.stage) { display: block !important; }
 .stage .actions button:hover { background: #0f1c13; color: #fff; }
 .stage .note { max-width: 44rem; }
 @media (max-width: 62rem) { .stage { min-height: 0; } .stage .mist { display: none; } .stage .bottle { position: static; width: 104px; height: auto; margin: 0.5rem 0 0 var(--gutter); } .stage .copy { margin: 0; padding: 1.5rem var(--gutter) 3rem; } }
+
+/* Smaller laptops and tablets: the bottle keeps clear of the buttons. */
+@media (min-width: 62.01rem) and (max-width: 80rem) { .stage .bottle { width: 19vw; height: auto; } .stage .mist { left: 19.2vw; } }
