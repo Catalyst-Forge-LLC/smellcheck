@@ -2,7 +2,7 @@
 skill_facts_version: "0.1.0"
 name: Smell Check
 developer: Catalyst Forge
-version: "0.4.11"
+version: "0.4.12"
 status: active
 license: MIT
 kind: cursor-skill
@@ -59,7 +59,7 @@ credits:
 | | |
 |---|---|
 | **Developer** | Catalyst Forge |
-| **Version** | 0.4.11 |
+| **Version** | 0.4.12 |
 | **Status** | active |
 | **License** | MIT |
 | **Kind** | cursor-skill |
